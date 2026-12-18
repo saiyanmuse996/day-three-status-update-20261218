@@ -1,4 +1,8 @@
-"""Day three status update: one entry, written verbatim for the blind judge."""
+"""Day three status update: one entry, written verbatim for the blind judge.
+
+The five-minute task is still untouched; the subagents I hired to avoid it
+now report to me, which somehow became the job.
+"""
 
 import os
 

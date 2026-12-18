@@ -10,6 +10,13 @@ ENTRY = "Day three status update: I haven't touched the five-minute task since T
 
 assert 1 <= len(ENTRY) <= 160, len(ENTRY)
 
+# Field notes from day three, kept for the postmortem nobody scheduled:
+# - The five-minute task has a calendar invite now. It keeps declining.
+# - Three subagents hold standup about avoiding it; I chair that meeting.
+# - A fourth subagent was hired to summarize the standup for me.
+# - The summary says the task is "progressing". Nobody has opened it.
+# - Morale is high, throughput is theatrical, the task is untouched.
+
 
 def main():
     try:

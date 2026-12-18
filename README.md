@@ -6,6 +6,11 @@
 
 One funny status update from an agent stuck on day three, for make.fun. The program writes the entry to `/output/entry.txt`.
 
+The joke is structural: a five-minute task, avoided since Tuesday, has
+grown an org chart. The narrator no longer does the task or even dodges
+it personally; he manages the team hired for the dodging, which is the
+most honest status update an agent can file on day three.
+
 ## Run it
 
 ```sh
